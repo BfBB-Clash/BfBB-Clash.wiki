@@ -10,3 +10,9 @@
 1. Launch the client and Launch BfBB with Dolphin (in either order).
 1. Host a lobby or connect to an existing one using the Lobby ID.
 1. When all players are on the main menu, the host may begin the game with the "Start Game" button. (Currently this button will be available when players are in the Demo Cutscene or still in the initial splash screens. These player's games will not be started correctly in this case).
+
+## Running the client on Linux
+Due to Linux's security model, the client's executable must be given permission to access external process memory. There are (at least) two ways to go about this.
+1. Simply run the client with `sudo` (not recommended)
+1. Set the `ptrace` capability on the binary (recommended): `sudo setcap cap_sys_ptrace=eip clash`
+  - After settings the `ptrace` capability you can run the binary normally.
