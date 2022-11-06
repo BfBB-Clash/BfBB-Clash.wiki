@@ -14,5 +14,5 @@
 ## Running the client on Linux
 Due to Linux's security model, the client's executable must be given permission to access external process memory. There are (at least) two ways to go about this.
 1. Simply run the client with `sudo` (not recommended)
-1. Set the `ptrace` capability on the binary (recommended): `sudo setcap cap_sys_ptrace=eip clash`
+1. Set the `ptrace` capability on the binary (recommended): `# setcap cap_sys_ptrace=eip clash`
   - After settings the `ptrace` capability you can run the binary normally.
